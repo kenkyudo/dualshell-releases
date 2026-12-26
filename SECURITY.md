@@ -10,7 +10,9 @@ not in a public issue.
 OpenSSH does the logging in, checks host keys and encrypts the connection.
 dualshell only opens network connections of its own to look for updates, unless you turn
 that off, and does not write your keystrokes to disk. Its own commands go into the shell's history. On servers without a
-shell, it keeps a history of commands itself, in a file that only you can read.
+shell, it keeps a history of commands itself, in a file that only you can read. On
+Windows, switching to PowerShell passes what is on the screen through a temporary file of
+yours, which is deleted at once.
 
 A malicious server can show you anything, as with `ssh`. Beyond that, it must not
 be able to read or change files on your machine, or run commands there:

@@ -71,7 +71,8 @@ dualshell -p 2222 me@192.0.2.10     # or an address; see dualshell --help
 | `:help` | Show these commands |
 | `exit` | Quit |
 
-These commands work in either shell. You can edit them like any other, complete them
+Both shells share one history on the screen, with a line where you have switched. These
+commands work in either shell. You can edit them like any other, complete them
 with Tab, and get them back with the Up key. If there are several ways to complete a
 name, press Tab again to list them: remote names in magenta, and local ones in cyan.
 
